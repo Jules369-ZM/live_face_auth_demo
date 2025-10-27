@@ -1,0 +1,82 @@
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+coverage/
+lib/generated_plugin_registrant.dart
+
+# Build outputs
+*.apk
+*.aab
+*.so
+*.dylib
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+
+# Web
+web/canvaskit/
+web/wasm/
+web/wasm_release/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Generated files
+*.g.dart
+*.gr.dart
+*.freezed.dart
+
+# Firebase
+firebase-debug.log
+firestore-debug.log
+
+# Local development
+*.local
+
+# Test coverage
+coverage/
+
+# Miscellaneous
+*.lock
+*.lock8
